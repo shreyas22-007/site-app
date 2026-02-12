@@ -1,0 +1,24 @@
+[
+  {
+    "id": "HPCL-1770886264412",
+    "projectNumber": "ABC-437890",
+    "yearMonth": "2026-Sep",
+    "photoUri": "/uploads/HPCL-1770886264338-366163795.jpeg",
+    "includeGPS": true,
+    "latitude": "19.060378",
+    "longitude": "73.032780",
+    "address": "HPCL R & D Center , Navi Mumbai, Maharashtra 400703",
+    "timestamp": "2026-02-12T08:51:04.412Z"
+  },
+  {
+    "id": "HPCL-1770886647676",
+    "projectNumber": "ABC-975123",
+    "yearMonth": "2026-Nov",
+    "photoUri": "/uploads/HPCL-1770886647336-252049542.jpeg",
+    "includeGPS": true,
+    "latitude": "19.060409",
+    "longitude": "73.032798",
+    "address": "HPCL R & D Center , Navi Mumbai, Maharashtra 400703",
+    "timestamp": "2026-02-12T08:57:27.676Z"
+  }
+]
